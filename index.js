@@ -23,7 +23,7 @@ function hitungHarga(){
     let totalBayar = 0;
     if(jumlahBarang > 10){
         diskon = 12;
-        totalBayar = totalHarga - (hargaBarang * diskon / 100);
+        totalBayar = totalHarga - (totalHarga * diskon / 100);
     } else {
         totalBayar = totalHarga;
     }
