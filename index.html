@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Fadhlan Sayyidan Hakim 103032300180</title>
+        <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+        <script src="index.js"></script>
+    </head>
+    <body class="bg-info">
+        <nav class="navbar bg-primary d-flex justify-content-center">
+            <h1 class="text-decoration-underline text-light">Form Pemesanan</h1>
+        </nav>
+        <form class="pt-5 d-block">
+            <div class="container">
+                <div class="row">
+                    <div class="col-2">
+                        <label class="form-label">Kode Barang</label>
+                    </div>
+                    <div class="col-8">
+                        <input type="text" class="form-control" id="KodeBarang">
+                    </div>
+                    <div class="col-2">
+                        <buuton type="button"  onclick="cariBarang()" class="btn btn-secondary">Tebak</button>
+                    </div>
+                </div>
+                <div class="row mt-5">
+                    <div class="col-2">
+                        <label class="form-label">Nama Barang</label>
+                    </div>
+                    <div class="col-8">
+                        <input type="text" class="form-control" id="NamaBarang" readonly>
+                    </div>
+                </div>
+                <div class="row mt-5">
+                    <div class="col-2">
+                        <label class="form-label">Harga Barang</label>
+                    </div>
+                    <div class="col-8">
+                        <input type="number" class="form-control" id="HargaBarang" readonly>
+                    </div>
+                </div>
+                <div class="row mt-5">
+                    <div class="col-2">
+                        <label class="form-label">Jumlah Barang</label>
+                    </div>
+                    <div class="col-8">
+                        <input type="number" class="form-control" id="JumlahBarang">
+                    </div>
+                    <div class="col-2">
+                        <buuton type="button" onclick="hitungHarga()" class="btn btn-secondary">Hitung</button>
+                    </div>
+                </div>
+                <div class="row mt-5">
+                    <div class="col-2">
+                        <label class="form-label">Total Harga</label>
+                    </div>
+                    <div class="col-8">
+                        <input type="text" class="form-control" id="TotalHarga" readonly>
+                    </div>
+                </div>
+                <div class="row mt-5">
+                    <div class="col-2">
+                        <label class="form-label">Diskon</label>
+                    </div>
+                    <div class="col-8">
+                        <input type="text" class="form-control" id="Diskon" readonly>
+                    </div>
+                </div>
+                <div class="row mt-5">
+                    <div class="col-2">
+                        <label class="form-label">Total Bayar</label>
+                    </div>
+                    <div class="col-8">
+                        <input type="text" class="form-control" id="TotalBayar" readonly>
+                    </div>
+                </div>
+                <div class="row mt-5">
+                    <div class="col-2">
+                        <buuton type="button" onclick="window.print()" class="btn btn-secondary">Cetak</button>
+                    </div>
+                </div>
+                    
+                </div>
+            </div>
+        </form>
+    </body>
+</html>
